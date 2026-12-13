@@ -6,7 +6,7 @@ One keypress to your terminal. DropTerm slides a full terminal over your work, t
 
 ## The summon is the product
 
-A global key drops the panel from the top (or bottom) edge of the screen; the same key hides it again. Hiding never tears the shell session down: the PTY stays alive while the panel is away, so long-running jobs keep running behind your other work. On Wayland the panel is a true layer-shell overlay — anchored to the work area, animated by the compositor, hidden from Alt-Tab and the dock. On macOS it is a real summonable window with its own registered hotkey, and on Windows an installer or a portable zip gets you the same drop-down. Where a desktop lacks layer-shell, such as GNOME and other X11 sessions, an experimental window mode summons a normal terminal window instead, and an optional GNOME Shell extension gives it the drop-down shape. Differences like these are documented and pinned in settings, never papered over.
+A global key drops the panel from the top (or bottom) edge of the screen; the same key hides it again. Hiding never tears the shell session down: the PTY stays alive while the panel is away, so long-running jobs keep running behind your other work. On Wayland the panel is a true layer-shell overlay — anchored to the work area, animated by the compositor, hidden from Alt-Tab and the dock. On macOS it is a real summonable window with its own registered hotkey, and on Windows an installer or a portable zip gets you the same drop-down. Where a desktop lacks layer-shell, such as GNOME and other X11 sessions, an experimental window mode summons a normal terminal window instead, and an optional GNOME Shell extension gives it the drop-down shape.
 
 ## Tabs and profiles
 
@@ -24,7 +24,7 @@ In Rich input mode the terminal ghosts the rest of your command from the tab's o
 
 ## The command palette
 
-Ctrl+Shift+P opens a fuzzy search over every app verb — tabs, profiles, settings, plugins — so every action in the app is one keystroke away, discoverable without memorizing a chord sheet.
+Ctrl+Shift+P opens a fuzzy search over every app verb — tabs, profiles, settings, plugins — so every action in the app is one keystroke away.
 
 ## Theming and sessions
 
@@ -44,4 +44,4 @@ Linux on Wayland is the per-release-tested primary, with COSMIC as the flagship 
 
 ## Getting it and the source
 
-Release tarballs with signed checksums, the self-verifying installer, and the Windows installers are on the [documentation site](https://l1br3-io.github.io/dropterm). The full source, the research decision log, and the issue tracker live on [GitHub](https://github.com/l1br3-io/dropterm). Licensed GPL-3.0-only; the terminal engine carries forward work from alacritty and System76's cosmic-term under the same license.
+Release tarballs with signed checksums, the self-verifying installer, and the Windows installers are on the [documentation site](https://l1br3-io.github.io/dropterm). The full source and the issue tracker live on [GitHub](https://github.com/l1br3-io/dropterm). Licensed GPL-3.0-only; the terminal engine carries forward work from alacritty and System76's cosmic-term under the same license.

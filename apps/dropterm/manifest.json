@@ -2,11 +2,11 @@
   "id": "dropterm",
   "name": "DropTerm",
   "author": "l1br3-io",
-  "description": "The Yakuake/Guake drop-down terminal, rebuilt natively in Rust on GPUI. One keypress slides a full terminal over your work; hide it and the session stays alive. A Wayland layer-shell overlay with tabs, profiles, autosuggestions, a command palette and hot-reloading Lua plugins.",
+  "description": "A powerful, native, cross-platform Yakuake/Guake-style drop-down terminal, written in Rust on GPUI — autocomplete, plugins, and more.",
   "category": "terminal",
   "platforms": ["Linux", "macOS", "Windows"],
   "website": "https://l1br3-io.github.io/dropterm",
   "source": "https://github.com/l1br3-io/dropterm",
-  "publishedAt": "2026-12-13T00:00:00Z",
+  "publishedAt": "2026-12-14T00:00:00Z",
   "previews": ["preview0.png", "preview1.png", "preview2.png", "preview3.png"]
 }
