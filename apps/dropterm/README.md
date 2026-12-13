@@ -20,6 +20,8 @@ A slim band along the bottom shows the foreground process, the working directory
 
 In Rich input mode the terminal ghosts the rest of your command from the tab's own history, fish-style. Press Right to accept a whole suggestion or take just one word; your shell keeps its own editing, history, and keybindings untouched.
 
+![Suggestions from history and subcommands while typing](preview2.png)
+
 ## The command palette
 
 Ctrl+Shift+P opens a fuzzy search over every app verb — tabs, profiles, settings, plugins — so every action in the app is one keystroke away, discoverable without memorizing a chord sheet.
@@ -33,8 +35,6 @@ Twelve built-in color schemes, plus your own scheme files, with COSMIC desktop t
 Everyday actions are CLI verbs over a documented, stable D-Bus interface: open a tab under a profile, rename it, ask whether the panel is visible. Shell integration scripts for the common shells are injected at spawn, so the chips band and the history stay accurate without any aliasing on your side.
 
 ## Extend it in Lua
-
-![A plugin surface inside the DropTerm window](preview2.png)
 
 Plugins are Lua 5.4 scripts that hot-reload when saved. They can register commands, title tabs, draw chips, open dialogs, and dock whole panel views into a side rail. The trust model is stated plainly in the docs: plugins have full access to your system, so install the ones you would install a program.
 
